@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffe6f0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    background-color: #ffffff;
+    padding: 45px 70px;
+    border-radius: 14px;
+}
+
+/* Heading */
+h1 {
+    display: block;
+    text-align: center;
+    font-size: 3rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #cc0066;
+    transition: all 0.3s ease;
+}
+
+/* Glow when ON */
+h1.on {
+    color: #ff1493;
+    text-shadow: 
+        0 0 8px #ff69b4,
+        0 0 16px #ff69b4,
+        0 0 24px #ff1493;
+    transform: scale(1.1);
+}
+
+/* Button */
+button {
+    display: inline-block;
+    padding: 14px 32px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    background-color: #ff66b2;
+    color: white;
+    transition: 
+        background-color 0.3s ease,
+        transform 0.15s ease;
+}
+
+/* Button press animation */
+button:active {
+    transform: scale(0.95);
+}
+
+button.on {
+    background-color: #ff1493;
+    box-shadow: 0 0 12px #ff69b4;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .container {
+        width: 90%;
+        padding: 35px;
+    }
+
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
